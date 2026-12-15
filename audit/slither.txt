@@ -1,0 +1,5 @@
+INFO:Detectors:
+Detector: arbitrary-send-erc20
+UsdcGasPaymaster._validatePaymasterUserOp(PackedUserOperation,bytes32,uint256) (src/UsdcGasPaymaster.sol#121-151) uses arbitrary from in transferFrom: usdc.safeTransferFrom(userOp.sender,address(this),maxCharge) (src/UsdcGasPaymaster.sol#148)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#arbitrary-from-in-transferfrom
+INFO:Slither:. analyzed (29 contracts with 102 detectors), 1 result(s) found
